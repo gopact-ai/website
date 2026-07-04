@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">gopact mark</title>
+  <desc id="desc">A geometric mark for gopact.</desc>
+  <rect width="120" height="120" rx="24" fill="#1d6f77"/>
+  <path d="M32 60c0-18 13-30 30-30h24v14H62c-9 0-16 7-16 16s7 16 16 16h12V63H60V50h28v40H62c-17 0-30-12-30-30z" fill="#ffffff"/>
+</svg>

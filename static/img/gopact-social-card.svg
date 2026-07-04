@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">gopact social card</title>
+  <desc id="desc">Social preview card for gopact.</desc>
+  <rect width="1200" height="630" fill="#102a31"/>
+  <rect x="80" y="80" width="1040" height="470" rx="28" fill="#f7faf9"/>
+  <rect x="130" y="130" width="120" height="120" rx="24" fill="#1d6f77"/>
+  <path d="M160 190c0-27 20-45 45-45h36v21h-36c-14 0-24 10-24 24s10 24 24 24h18v-20h-20v-19h42v60h-40c-25 0-45-18-45-45z" fill="#ffffff"/>
+  <text x="300" y="205" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700" fill="#102a31">gopact</text>
+  <text x="300" y="285" font-family="Inter, Arial, sans-serif" font-size="34" fill="#234a50">Typed, observable, and resumable</text>
+  <text x="300" y="335" font-family="Inter, Arial, sans-serif" font-size="34" fill="#234a50">agent workflows for Go.</text>
+  <text x="300" y="430" font-family="Inter, Arial, sans-serif" font-size="28" fill="#1d6f77">gopact-ai.org</text>
+</svg>

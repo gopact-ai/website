@@ -1,0 +1,21 @@
+# Installation
+
+Install the core SDK in a Go module:
+
+```bash
+go get github.com/gopact-ai/gopact
+```
+
+The examples repository uses released versions of the core SDK and official extensions:
+
+```bash
+git clone https://github.com/gopact-ai/gopact-examples.git
+cd gopact-examples
+go test ./...
+```
+
+## Requirements
+
+- Go 1.25.11 or newer for the current repositories.
+- Network access for downloading Go modules.
+- Provider credentials only for integration examples that call real model APIs.

@@ -1,0 +1,12 @@
+# Resumability
+
+Long-running agent work should be able to pause, recover, and resume.
+
+`gopact` includes checkpointing and replay-oriented APIs so workflow state can be preserved across failures or process boundaries.
+
+Resumability is especially important for:
+
+- Multi-step agent tasks
+- Human review flows
+- Tool-heavy workflows
+- Distributed or asynchronous execution
